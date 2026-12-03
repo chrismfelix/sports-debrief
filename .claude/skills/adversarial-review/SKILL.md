@@ -25,7 +25,7 @@ If that is empty, ask for the plan and stop. If it is a file path, read the file
 ## Steps
 1. **Restate** in three lines: what the plan produces, which decision or brief assumption it serves, and what "done" means in it.
 2. **Classify.** Name the plan types it belongs to (usually more than one) from [lenses.md](lenses.md). Use the "Every plan" checks plus those types' checks only.
-3. **Keep.** Name 2–4 things the plan gets right that any change must not lose.
+3. **Keep.** Name any specific strengths of the plan that the revision should preserve.
 4. **Premortem.** Three months from now, the plan was carried out as written and it failed. Write the most likely failure stories, one or two sentences each. Only real threats: if there are two, write two.
 5. **Attack.** Work through the checks. For each candidate finding, try to refute it from the plan's own text first. Keep it only if it survives.
 6. **Simpler version.** Is there a smaller version that tests the same assumption or reaches the same decision? Describe it in five lines at most, or say there isn't one.
